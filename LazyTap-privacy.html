@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — LazyTap</title>
+  <style>
+    :root { color-scheme:light dark; --bg:#f7f7f8; --card:#fff; --text:#1c1c1e; --muted:#6b6b70; --line:#e5e5ea; --accent:#0a84ff; }
+    @media (prefers-color-scheme:dark) { :root { --bg:#0b0b0d; --card:#161618; --text:#f2f2f7; --muted:#98989f; --line:#2c2c2e; --accent:#64b5ff; } }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px 24px; }
+    h1 { font-size:1.75rem; margin:0 0 8px; letter-spacing:-.02em; }
+    h2 { font-size:1.2rem; margin:28px 0 10px; }
+    h3 { font-size:1.05rem; margin:20px 0 8px; }
+    p, li { color:var(--text); }
+    .meta { color:var(--muted); margin:0 0 24px; font-size:.95rem; }
+    ul { padding-left:1.2rem; }
+    a { color:var(--accent); }
+    .footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+    .language { display:flex; justify-content:flex-end; gap:8px; margin:0 0 12px; }
+    .language button { border:1px solid var(--line); border-radius:8px; padding:7px 12px; background:var(--card); color:var(--text); font:inherit; cursor:pointer; }
+    .language button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); }
+    [data-lang-content] { display:none; }
+    [data-lang-content].active { display:block; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="language" aria-label="Language selection">
+      <button type="button" data-lang-button="zh" aria-pressed="false">中文</button>
+      <button type="button" data-lang-button="en" aria-pressed="true">English</button>
+    </nav>
+
+    <article class="card" data-lang-content="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="meta">LazyTap · Last updated: December 3, 2026</p>
+      <p>This Privacy Policy describes how LazyTap handles information when You use the LazyTap iPhone app and its companion app for macOS (together, the “Apps”). LazyTap is designed to let an iPhone view and control a Mac on the same local network.</p>
+
+      <h2>Information and data handled by the Apps</h2>
+      <h3>Local-network connection</h3>
+      <p>The iPhone app discovers the Mac companion app on the local network and connects directly to it. The Apps do not use a LazyTap-operated cloud relay or require a LazyTap account. To provide the connection, the Apps exchange pairing and connection information, such as a pairing code, a device-specific trust token, and the Mac’s certificate fingerprint. The iPhone stores the trusted Mac fingerprint and pairing token in the device Keychain so that later connections can verify the same Mac. You can remove a trusted device from the app; the Mac companion app also provides controls to revoke trusted devices.</p>
+      <p>Pairing information, app and window lists, icons, screen video, and control input are transmitted between the iPhone and Mac over an encrypted TLS connection on the local network. The Mac certificate fingerprint must be checked on the first connection. Do not continue if the fingerprints do not match, and do not expose the Mac service to the public internet by port forwarding.</p>
+
+      <h3>Screen video and control input</h3>
+      <p>When You start a remote-control session, the Mac companion app captures the selected screen or window and streams the video to the paired iPhone. Touch gestures and keyboard input are sent back to the Mac to control its desktop. The Apps process screen video and input in memory for the live session and do not write that video or input to disk. The Apps do not capture audio. Remote input affects the Mac’s actual desktop, including moving its pointer and changing the frontmost app.</p>
+
+      <h3>Permissions</h3>
+      <ul>
+        <li><strong>Local Network (iPhone and Mac):</strong> used to discover and connect to the Mac on the local network.</li>
+        <li><strong>Screen Recording (Mac):</strong> used during remote control to capture the selected screen or window and stream it to the paired iPhone.</li>
+        <li><strong>Accessibility (Mac):</strong> used to perform the paired iPhone’s mouse, keyboard, window-focus, and text-paste actions on the Mac.</li>
+      </ul>
+      <p>You can review or revoke the macOS permissions in System Settings → Privacy &amp; Security. Revoking a required permission disables the related feature.</p>
+
+      <h3>Preferences and local data</h3>
+      <p>The Apps store preferences locally, including settings, favorite apps, and recently used app identifiers. The iPhone app also stores a device identifier and the Pro entitlement state locally. Trusted-device tokens and certificate fingerprints are stored in the device Keychain; the Mac companion app stores its TLS identity and trusted-device credentials in the Mac Keychain. You can remove trusted-device records in the Apps’ settings. Other local preferences can be cleared by removing the app or its data, subject to operating-system behavior; Keychain items may require removal through the app’s trust controls.</p>
+
+      <h3>Purchases</h3>
+      <p>LazyTap Pro is offered through Apple’s In-App Purchase system. Product availability, billing, payment details, and transaction processing are handled by Apple under the terms and privacy practices applicable to Your Apple Account and the App Store. LazyTap does not receive or store Your payment card details. The app uses StoreKit transaction information to verify whether Pro is available on the device.</p>
+
+      <h3>Support email</h3>
+      <p>If You contact support at <a href="mailto:lucky202408@gmail.com">lucky202408@gmail.com</a>, We receive the information You choose to include in Your message, such as Your email address, device and software versions, and issue details. We use it to respond to and troubleshoot Your request. Your email provider may process the message under its own privacy policy. Please do not send passwords, pairing codes, or security fingerprints.</p>
+
+      <h2>Analytics, advertising, and disclosure</h2>
+      <p>The Apps do not integrate third-party advertising, analytics, crash-reporting, or telemetry SDKs. macOS may create local system logs for permission events, and Apple may process diagnostic data according to Your device settings and Apple’s policies. We do not receive the local-network screen video or remote-control input, and we do not sell personal information. Information may be disclosed when required by law or necessary to protect rights and safety.</p>
+
+      <h2>Retention and deletion</h2>
+      <p>LazyTap does not operate a user account or cloud storage for remote sessions. Screen video and control input are handled for the live session and are not retained by LazyTap. Pairing credentials and preferences remain on Your devices until You remove them or remove the app, subject to operating-system behavior. Support correspondence may remain in the email accounts used to send and receive it; contact Us if You would like Us to delete correspondence that We control, subject to legal obligations.</p>
+
+      <h2>Children’s privacy</h2>
+      <p>The Apps are not directed to children, and We do not knowingly collect personal information from children through the Apps. If You believe a child has sent personal information to support, please contact Us so We can address the request.</p>
+
+      <h2>Security and limitations</h2>
+      <p>The Apps use TLS for local-network data transfer and store trusted-device credentials in the iPhone Keychain. No method of electronic transmission or storage can be guaranteed completely secure. LazyTap is intended for use on a trusted local network, not as an internet-accessible remote-control service. Screen capture and input also depend on macOS permissions and system behavior; locked screens, security dialogs, and protected content may not be available.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>We may update this Privacy Policy when the Apps or applicable requirements change. The updated policy will be posted on this page with a revised “Last updated” date. Changes take effect when posted.</p>
+
+      <h2>Contact</h2>
+      <p>For questions or privacy requests, contact us at <a href="mailto:lucky202408@gmail.com">lucky202408@gmail.com</a>.</p>
+      <div class="footer">LazyTap · iPhone app and macOS companion app</div>
+    </article>
+
+    <article class="card" data-lang-content="zh" lang="zh-Hans">
+      <h1>隐私政策</h1>
+      <p class="meta">懒得动（LazyTap）· 最近更新：2026 年 12 月 3 日</p>
+      <p>本隐私政策说明你使用懒得动 iPhone App 及其 macOS 配套 App（以下合称「本 App」）时，懒得动如何处理相关信息。懒得动用于在同一局域网内通过 iPhone 查看和控制 Mac。</p>
+
+      <h2>本 App 处理的信息</h2>
+      <h3>局域网连接</h3>
+      <p>iPhone App 会在局域网内发现 Mac 配套 App，并与所选 Mac 直接连接。本 App 不使用由懒得动运营的云端中继，也不要求注册懒得动账户。为了建立连接，两端会交换配对码、设备专属信任令牌、Mac 证书指纹等配对和连接信息。iPhone 会将受信任 Mac 的指纹和配对令牌保存在设备钥匙串中，以便后续验证连接的是同一台 Mac。你可以在 App 中移除受信任设备；Mac 配套 App 也提供撤销受信任设备的功能。</p>
+      <p>配对信息、应用和窗口列表、图标、屏幕画面及控制输入通过局域网中的 TLS 加密连接在 iPhone 与 Mac 之间传输。首次连接时必须核对 Mac 的证书指纹；如果指纹不一致，请勿继续连接。请勿通过端口转发将 Mac 服务暴露到公网。</p>
+
+      <h3>屏幕画面和控制输入</h3>
+      <p>开始遥控后，Mac 配套 App 会捕获所选屏幕或窗口，并将画面实时传输到已配对的 iPhone。触控手势和键盘输入会回传到 Mac，用于操作 Mac 桌面。本 App 在实时会话期间于内存中处理画面和输入，不将这些画面或输入写入磁盘，也不采集音频。遥控输入会作用于 Mac 的实际桌面，包括移动指针和切换前台应用。</p>
+
+      <h3>权限</h3>
+      <ul>
+        <li><strong>本地网络（iPhone 和 Mac）：</strong>用于发现并连接局域网中的 Mac。</li>
+        <li><strong>屏幕录制（Mac）：</strong>遥控期间用于捕获所选屏幕或窗口，并传输给已配对的 iPhone。</li>
+        <li><strong>辅助功能（Mac）：</strong>用于执行已配对 iPhone 发起的鼠标、键盘、窗口置前和文本粘贴操作。</li>
+      </ul>
+      <p>你可以在 macOS「系统设置 → 隐私与安全性」中查看或撤销相关权限。撤销必要权限后，对应功能将无法使用。</p>
+
+      <h3>偏好设置和本地数据</h3>
+      <p>本 App 会在设备本地保存偏好设置，包括应用设置、收藏应用和最近使用的应用标识符。iPhone App 还会在本地保存设备标识符和 Pro 权益状态。受信任设备令牌及证书指纹保存在设备钥匙串中；Mac 配套 App 会在 Mac 钥匙串中保存 TLS 身份和受信任设备凭证。你可以在 App 的信任设备管理功能中移除受信任设备。其他本地偏好数据可通过移除 App 或清除 App 数据删除，具体取决于操作系统行为；钥匙串项目可能需要通过 App 内的信任管理功能移除。</p>
+
+      <h3>购买</h3>
+      <p>懒得动 Pro 通过 Apple App 内购买系统提供。商品信息、账单、付款资料和交易处理由 Apple 按照适用于你的 Apple 账户及 App Store 的条款和隐私规则处理。懒得动不会接收或保存你的银行卡资料。App 使用 StoreKit 交易信息确认设备上的 Pro 权益。</p>
+
+      <h3>支持邮件</h3>
+      <p>如果你发送邮件至 <a href="mailto:lucky202408@gmail.com">lucky202408@gmail.com</a> 联系支持，我们会收到你主动写入邮件的信息，例如邮箱地址、设备与软件版本以及问题描述。我们使用这些信息回复并排查问题。邮件服务提供商可能依据其自身隐私政策处理邮件。请勿发送密码、配对码或安全指纹。</p>
+
+      <h2>分析、广告与信息披露</h2>
+      <p>本 App 未集成第三方广告、分析、崩溃报告或遥测 SDK。macOS 可能为权限事件生成本地系统日志；Apple 也可能根据你的设备设置及其政策处理诊断数据。我们不会接收局域网传输的屏幕画面或遥控输入，也不会出售个人信息。法律要求或为保护权利与安全所必需时，信息可能依法披露。</p>
+
+      <h2>保留与删除</h2>
+      <p>懒得动不运营用户账户，也不为遥控会话提供云端存储。屏幕画面和控制输入仅在实时会话中处理，不由懒得动留存。配对凭证和偏好设置保存在你的设备上，直到你将其移除或移除 App；具体行为取决于操作系统。支持邮件可能保留在发送和接收邮件的账户中；如需删除我们所控制的邮件记录，请联系我们，法律要求保留的情况除外。</p>
+
+      <h2>儿童隐私</h2>
+      <p>本 App 并非面向儿童，我们不会通过本 App 明知而收集儿童个人信息。如果你认为儿童向支持邮箱发送了个人信息，请联系我们处理。</p>
+
+      <h2>安全与使用限制</h2>
+      <p>本 App 使用 TLS 加密局域网数据传输，并将受信任设备凭证保存在 iPhone 钥匙串中。任何电子传输或存储方式都无法保证绝对安全。懒得动面向可信任的局域网使用，不是可通过互联网访问的远程控制服务。屏幕捕获和输入操作也受 macOS 权限与系统行为影响；锁屏、安全对话框和受保护内容可能无法显示或操作。</p>
+
+      <h2>政策变更</h2>
+      <p>当 App 功能或适用要求发生变化时，我们可能更新本隐私政策。更新版本会发布在本页面，并修改上方的「最近更新」日期；发布后即生效。</p>
+
+      <h2>联系我们</h2>
+      <p>如有隐私相关问题或请求，请发送邮件至 <a href="mailto:lucky202408@gmail.com">lucky202408@gmail.com</a>。</p>
+      <div class="footer">懒得动（LazyTap）· iPhone App 与 macOS 配套 App</div>
+    </article>
+  </main>
+  <script>
+    (() => {
+      const buttons = document.querySelectorAll('[data-lang-button]');
+      const sections = document.querySelectorAll('[data-lang-content]');
+      const preferred = navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en';
+      function setLanguage(language) {
+        document.documentElement.lang = language === 'zh' ? 'zh-Hans' : 'en';
+        sections.forEach(section => section.classList.toggle('active', section.dataset.langContent === language));
+        buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.langButton === language)));
+        document.title = language === 'zh' ? '隐私政策 — 懒得动' : 'Privacy Policy — LazyTap';
+      }
+      buttons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.langButton)));
+      setLanguage(preferred);
+    })();
+  </script>
+</body>
+</html>

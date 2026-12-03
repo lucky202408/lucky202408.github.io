@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Technical Support — LazyTap</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#f7f7f8; --card:#fff; --text:#1c1c1e; --muted:#6b6b70; --line:#e5e5ea; --accent:#0a84ff; --btn:#0a84ff; --btn-text:#fff; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#0b0b0d; --card:#161618; --text:#f2f2f7; --muted:#98989f; --line:#2c2c2e; --accent:#64b5ff; --btn:#0a84ff; --btn-text:#fff; } }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px 24px; }
+    h1 { font-size:1.75rem; margin:0 0 8px; letter-spacing:-.02em; }
+    h2 { font-size:1.15rem; margin:28px 0 10px; }
+    .meta { color:var(--muted); margin:0 0 24px; }
+    p { margin:0 0 14px; }
+    ul { padding-left:1.2rem; margin:0 0 14px; }
+    a { color:var(--accent); }
+    .cta { display:inline-block; margin-top:8px; padding:12px 18px; border-radius:12px; background:var(--btn); color:var(--btn-text); text-decoration:none; font-weight:600; }
+    .box { margin-top:18px; padding:14px 16px; border:1px solid var(--line); border-radius:12px; }
+    .muted { color:var(--muted); font-size:.95rem; }
+    .language { display:flex; justify-content:flex-end; gap:8px; margin:0 0 12px; }
+    .language button { border:1px solid var(--line); border-radius:8px; padding:7px 12px; background:var(--card); color:var(--text); font:inherit; cursor:pointer; }
+    .language button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); }
+    [data-lang-content] { display:none; }
+    [data-lang-content].active { display:block; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="language" aria-label="Language selection">
+      <button type="button" data-lang-button="zh" aria-pressed="false">中文</button>
+      <button type="button" data-lang-button="en" aria-pressed="true">English</button>
+    </nav>
+
+    <article class="card" data-lang-content="en" lang="en">
+      <h1>Technical Support</h1>
+      <p class="meta">LazyTap — iPhone remote control for Mac</p>
+      <p>Need help connecting your iPhone to your Mac, pairing, viewing the screen, controlling apps or windows, using keyboard input, or restoring a Pro purchase? Contact us by email.</p>
+      <h2>Contact</h2>
+      <p>Email <a href="mailto:lucky202408@gmail.com?subject=LazyTap%20Support">lucky202408@gmail.com</a>.</p>
+      <a class="cta" href="mailto:lucky202408@gmail.com?subject=LazyTap%20Support">Email Support</a>
+      <div class="box">
+        <p class="muted" style="margin-bottom:8px;">To help us investigate, please include:</p>
+        <ul>
+          <li>Your iPhone model and iOS version</li>
+          <li>Your Mac model and macOS version</li>
+          <li>LazyTap app version and Mac companion app version</li>
+          <li>A description of what happened and steps to reproduce the issue</li>
+          <li>Screenshots or a screen recording, if relevant and safe to share</li>
+        </ul>
+        <p class="muted">Please do not email pairing codes, passwords, security fingerprints, or other sensitive information.</p>
+      </div>
+      <h2>Common connection checks</h2>
+      <ul>
+        <li><strong>Cannot find the Mac:</strong> Confirm both devices are on the same local Wi-Fi network, the Mac companion app is open, and Local Network access is allowed.</li>
+        <li><strong>Screen is blank or unavailable:</strong> On the Mac, allow LazyTap under System Settings → Privacy &amp; Security → Screen Recording, then quit and reopen the Mac app if needed.</li>
+        <li><strong>Mouse or keyboard actions do not work:</strong> On the Mac, allow LazyTap under System Settings → Privacy &amp; Security → Accessibility.</li>
+        <li><strong>Fingerprint does not match:</strong> Do not continue. Compare the fingerprint displayed on iPhone and Mac; if the Mac identity has changed, remove the old trusted device and pair again only after verifying the new fingerprint.</li>
+        <li><strong>Connection is slow or unstable:</strong> Streaming depends on Wi-Fi conditions, screen or window size, and device performance. Keep both devices on a reliable local network.</li>
+        <li><strong>Pro purchase is not available:</strong> Check that you are using the Apple Account used for the purchase, then try Restore Purchases in the app.</li>
+      </ul>
+      <h2>Privacy</h2>
+      <p>For information about data and permissions, see our <a href="./LazyTap-privacy.html">Privacy Policy</a>.</p>
+      <p class="muted" style="margin-top:28px;">We aim to respond within 1–3 business days.</p>
+    </article>
+
+    <article class="card" data-lang-content="zh" lang="zh-Hans">
+      <h1>技术支持</h1>
+      <p class="meta">懒得动（LazyTap）— iPhone 局域网遥控 Mac</p>
+      <p>如果你在 iPhone 与 Mac 连接、配对、查看屏幕、控制应用或窗口、键盘输入，或恢复 Pro 购买方面需要帮助，欢迎发送邮件联系我们。</p>
+      <h2>联系支持</h2>
+      <p>请发送邮件至 <a href="mailto:lucky202408@gmail.com?subject=LazyTap%20Support">lucky202408@gmail.com</a>。</p>
+      <a class="cta" href="mailto:lucky202408@gmail.com?subject=LazyTap%20Support">发送支持邮件</a>
+      <div class="box">
+        <p class="muted" style="margin-bottom:8px;">为了便于排查，请在邮件中注明：</p>
+        <ul>
+          <li>iPhone 型号和 iOS 版本</li>
+          <li>Mac 型号和 macOS 版本</li>
+          <li>懒得动 iPhone App 与 Mac 配套 App 的版本</li>
+          <li>问题现象及复现步骤</li>
+          <li>如有帮助，可附上截图或录屏；请先确认其中不含敏感信息</li>
+        </ul>
+        <p class="muted">请勿通过邮件发送配对码、密码、安全指纹或其他敏感信息。</p>
+      </div>
+      <h2>常见连接问题</h2>
+      <ul>
+        <li><strong>找不到 Mac：</strong>确认两台设备连接到同一局域网 Wi‑Fi、Mac 配套 App 正在运行，并已允许本地网络访问。</li>
+        <li><strong>画面空白或无法显示：</strong>在 Mac 的「系统设置 → 隐私与安全性 → 屏幕录制」中允许懒得动；如仍无画面，可完全退出并重新打开 Mac App。</li>
+        <li><strong>鼠标或键盘操作无效：</strong>在 Mac 的「系统设置 → 隐私与安全性 → 辅助功能」中允许懒得动。</li>
+        <li><strong>安全指纹不一致：</strong>请勿继续连接。比较 iPhone 与 Mac 显示的指纹；若 Mac 身份已更换，先移除 iPhone 上旧的受信任设备，确认新指纹后再重新配对。</li>
+        <li><strong>连接缓慢或不稳定：</strong>画面表现受 Wi‑Fi、屏幕或窗口尺寸及设备性能影响，请确保两台设备处于稳定的本地网络。</li>
+        <li><strong>Pro 购买未生效：</strong>确认使用购买时的 Apple 账户，并在 App 中尝试「恢复购买」。</li>
+      </ul>
+      <h2>隐私</h2>
+      <p>有关数据处理和权限的说明，请查看<a href="./LazyTap-privacy.html">隐私政策</a>。</p>
+      <p class="muted" style="margin-top:28px;">我们会尽量在 1–3 个工作日内回复。</p>
+    </article>
+  </main>
+  <script>
+    (() => {
+      const buttons = document.querySelectorAll('[data-lang-button]');
+      const sections = document.querySelectorAll('[data-lang-content]');
+      const preferred = navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en';
+      function setLanguage(language) {
+        document.documentElement.lang = language === 'zh' ? 'zh-Hans' : 'en';
+        sections.forEach(section => section.classList.toggle('active', section.dataset.langContent === language));
+        buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.langButton === language)));
+        document.title = language === 'zh' ? '技术支持 — 懒得动' : 'Technical Support — LazyTap';
+      }
+      buttons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.langButton)));
+      setLanguage(preferred);
+    })();
+  </script>
+</body>
+</html>
