@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="双语输入法技术支持：键盘启用、离线翻译、本地智能联想、主题与购买问题。" />
+  <title>技术支持 — 双语输入法</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #eae6df;
+      --card: #fcfbf8;
+      --text: #1c1917;
+      --muted: #70685e;
+      --line: #ddd6cb;
+      --accent: #a63f16;
+      --btn: #a63f16;
+      --btn-text: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171614;
+        --card: #24211d;
+        --text: #faf8f5;
+        --muted: #b9b1a6;
+        --line: #484138;
+        --accent: #f7a47c;
+        --btn: #f7a47c;
+        --btn-text: #24180f;
+      }
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-wrap: anywhere;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    .language-switch { display: flex; justify-content: flex-end; gap: 8px; margin-bottom: 16px; }
+    .language-switch button {
+      min-height: 44px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 10px;
+      background: var(--card); color: var(--text); font: inherit; cursor: pointer;
+    }
+    .language-switch button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+    .language-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .card:not([hidden]) + .card { margin-top: 24px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 28px 24px; }
+    h1 { font-size: 1.75rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.2rem; margin: 28px 0 10px; }
+    h3 { font-size: 1.05rem; margin: 20px 0 8px; }
+    .meta { color: var(--muted); margin: 0 0 24px; }
+    p { margin: 0 0 14px; }
+    ul, ol { padding-left: 1.3rem; margin: 0 0 14px; }
+    li + li { margin-top: 8px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .cta {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--btn);
+      color: var(--btn-text);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .box { margin-top: 20px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; }
+    .box ul { margin-bottom: 0; }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    .footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); }
+    @media (max-width: 480px) {
+      main { padding: 20px 12px 40px; }
+      .card { padding: 24px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="language-switch" aria-label="语言 / Language" hidden>
+      <button type="button" lang="zh-Hans" data-set-language="zh" aria-pressed="false">中文</button>
+      <button type="button" lang="en" data-set-language="en" aria-pressed="false">English</button>
+    </nav>
+    <article class="card" lang="zh-Hans" data-language="zh" data-description="双语输入法技术支持：键盘启用、离线翻译、本地智能联想、主题与购买问题。">
+      <h1>技术支持</h1>
+      <p class="meta">双语输入法（DuoKey）— 支持离线翻译的中英双语键盘</p>
+
+      <p>如果你在键盘启用、拼音或九宫格输入、翻译、主题或购买方面遇到问题，可以通过以下方式联系我们。</p>
+
+      <h2>联系我们</h2>
+      <p>邮箱：<a href="mailto:lucky202408@gmail.com?subject=DuoKey%20Support">lucky202408@gmail.com</a></p>
+      <a class="cta" href="mailto:lucky202408@gmail.com?subject=DuoKey%20Support">发送支持邮件</a>
+
+      <div class="box">
+        <p class="muted">为便于排查，请尽量提供：</p>
+        <ul>
+          <li>你的 iPhone 或 iPad 型号，以及 iOS 或 iPadOS 版本。</li>
+          <li>App 版本，可在「配置」页面底部查看。</li>
+          <li>出现问题的 App、使用的键盘布局，以及所选翻译语言。</li>
+          <li>简短的问题描述、复现步骤和错误提示。</li>
+          <li>如有帮助，可附上截图或导出的键盘诊断报告。发送附件前请去除私人内容。</li>
+        </ul>
+      </div>
+
+      <h2>启用键盘</h2>
+      <ol>
+        <li>打开系统「设置 → 通用 → 键盘 → 键盘 → 添加新键盘」，选择「双语输入法」。</li>
+        <li>在键盘列表中点开「双语输入法」，开启<strong>允许完全访问</strong>，以使用共享设置和键盘翻译。</li>
+        <li>打开 App，在「首页」选择语言并下载所需的离线语言包。</li>
+        <li>点入输入框，长按地球键并选择「双语输入法」。你可以先在首页的键盘练习区试用。</li>
+      </ol>
+
+      <h2>常见问题</h2>
+      <h3>为什么在某些 App 中找不到键盘？</h3>
+      <p>请先确认已在系统键盘列表中启用，再通过地球键切换。安全输入框或部分特殊输入框可能使用系统键盘，也有些 App 不允许使用第三方键盘。</p>
+
+      <h3>为什么翻译提示下载语言包或开启完全访问？</h3>
+      <p>打开「配置 → 离线语言包与词库」，检查所选语言对。如果需要双向翻译，请下载两个方向的语言包。下载需要联网，安装完成后可在设备上离线翻译。简繁字形转换无需下载语言包。</p>
+      <p>如果提示需要完全访问，请在系统键盘设置中开启，再切回键盘。出现临时错误时，可以点击「重试」。功能可用性取决于 Apple Translation 对当前设备和语言对的支持情况。</p>
+
+      <h3>如何调整布局、翻译和主题？</h3>
+      <p>打开「配置」，可选择 26 键拼音或九宫格 T9、开关即时翻译，并选择主题。「拼音容错」提供中文 26 键的模糊音与邻键纠错候选，这些选项默认关闭。</p>
+
+      <h3>如何管理本地学习？</h3>
+      <p>在「配置」中开启或关闭「本地智能联想」。如果需要重置学习过的词汇和选词偏好，进入「离线语言包与词库」，选择「清除 Rime 学习数据」。键盘会在下次使用时重置学习词库。关闭联想本身不会删除已有学习数据。</p>
+
+      <h3>Pro 包含什么？如何恢复购买？</h3>
+      <p>Pro 采用一次性买断，永久解锁日语、韩语、法语和德语翻译选项，以及额外主题。键盘提供中文和英文输入布局。可选的支持徽章为单独购买项目。</p>
+      <p>使用原购买时的 Apple 账户，打开专业版页面并点击「恢复购买」。返回键盘前，请重新打开主 App 刷新购买状态。购买和恢复购买需要连接 App Store。退款申请可通过 <a href="https://reportaproblem.apple.com/" rel="noopener noreferrer">Apple「报告问题」服务</a>提交。</p>
+
+      <h3>如何分享诊断报告？</h3>
+      <p>打开「配置 → 键盘诊断」，点击「刷新」后选择「导出」。报告包含技术事件、App 与系统版本，以及数字形式的诊断信息，不含输入正文或译文。只有在系统分享面板中选择接收方后，报告才会发送。</p>
+
+      <div class="footer">
+        <p class="muted">查看<a href="./duokey-privacy.html?lang=zh" data-local-page>隐私政策</a>与 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">使用条款</a>。</p>
+      </div>
+    </article>
+    <article class="card" lang="en" data-language="en" data-description="Get help with DuoKey: keyboard setup, offline translation, local learning, themes, and purchases.">
+      <h1>Technical Support</h1>
+      <p class="meta">DuoKey — Chinese &amp; English keyboard with offline translation</p>
+
+      <p>Need help with DuoKey’s keyboard setup, Pinyin or T9 input, translation, themes, or purchases? Contact us with the details below. DuoKey is listed as <span lang="zh-Hans">双语输入法</span> on your device.</p>
+
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:lucky202408@gmail.com?subject=DuoKey%20Support">lucky202408@gmail.com</a></p>
+      <a class="cta" href="mailto:lucky202408@gmail.com?subject=DuoKey%20Support">Email Support</a>
+
+      <div class="box">
+        <p class="muted">To help us investigate, please include:</p>
+        <ul>
+          <li>Your iPhone or iPad model and iOS or iPadOS version.</li>
+          <li>The app version, shown at the bottom of <span lang="zh-Hans">配置</span> (Settings).</li>
+          <li>The app where the problem occurs, your keyboard layout, and the selected translation languages.</li>
+          <li>A short description, the steps to reproduce the issue, and any error message.</li>
+          <li>If useful, a screenshot or an exported keyboard diagnostic report. Remove private content before sending attachments.</li>
+        </ul>
+      </div>
+
+      <h2>Set Up the Keyboard</h2>
+      <ol>
+        <li>Open system Settings → General → Keyboard → Keyboards → Add New Keyboard, then select <span lang="zh-Hans">双语输入法</span>.</li>
+        <li>Tap <span lang="zh-Hans">双语输入法</span> in the keyboard list and enable <strong>Allow Full Access</strong> for shared settings and keyboard translation.</li>
+        <li>Open the app, choose your languages on <span lang="zh-Hans">首页</span> (Home), and download the required offline language packs.</li>
+        <li>Tap a text field, then hold the globe key and select <span lang="zh-Hans">双语输入法</span>. You can try it in the practice area on Home.</li>
+      </ol>
+
+      <h2>Common Questions</h2>
+      <h3>Why is the keyboard missing in an app?</h3>
+      <p>Check that it is enabled in the system keyboard list, then switch with the globe key. iOS may use its own keyboard in secure or certain specialized text fields, and some apps do not allow third-party keyboards.</p>
+
+      <h3>Why does translation ask for a language pack or Full Access?</h3>
+      <p>Open <span lang="zh-Hans">配置 → 离线语言包与词库</span> (Settings → Offline Language Packs &amp; Dictionaries) and check the selected language pair. If you need translation in both directions, download both directions. Language downloads require an internet connection; installed packs support translation on your device. Simplified–Traditional character conversion needs no download.</p>
+      <p>If Full Access is requested, enable it in the system keyboard settings and switch back to the keyboard. If a temporary error appears, tap <span lang="zh-Hans">重试</span> (Retry). Availability depends on Apple Translation support for your device and language pair.</p>
+
+      <h3>How do I change the layout, translation, or theme?</h3>
+      <p>Open <span lang="zh-Hans">配置</span> (Settings) to choose 26-key Pinyin or nine-key T9, toggle instant translation, and select a theme. <span lang="zh-Hans">拼音容错</span> offers optional fuzzy Pinyin and nearby-key correction suggestions for Chinese 26-key input. These options are off by default.</p>
+
+      <h3>How do I control local learning?</h3>
+      <p>Turn <span lang="zh-Hans">本地智能联想</span> (Local Learning) on or off in Settings. To reset learned words and preferences, open <span lang="zh-Hans">离线语言包与词库</span> and select <span lang="zh-Hans">清除 Rime 学习数据</span> (Clear Rime Learning Data). The keyboard applies the dictionary reset when it is next used. Turning learning off does not itself delete existing learned data.</p>
+
+      <h3>What does Pro include, and how do I restore it?</h3>
+      <p>Pro is a one-time purchase that permanently unlocks Japanese, Korean, French, and German translation options and the additional themes. The keyboard offers Chinese and English typing layouts. The optional support badge is a separate purchase.</p>
+      <p>To restore eligible purchases, use the same Apple Account used for the purchase, open the Pro page, and tap <span lang="zh-Hans">恢复购买</span> (Restore Purchases). Reopen the main app to refresh purchase status before returning to the keyboard. Purchase and restore operations require access to the App Store. Refund requests can be submitted through <a href="https://reportaproblem.apple.com/" rel="noopener noreferrer">Apple’s Report a Problem service</a>.</p>
+
+      <h3>How do I share a diagnostic report?</h3>
+      <p>Open <span lang="zh-Hans">配置 → 键盘诊断</span> (Settings → Keyboard Diagnostics), tap Refresh, then Export. The report contains technical events, app and system versions, and numeric diagnostic information; it excludes input text and translations. Reports are sent only when you choose a destination in the system share sheet.</p>
+
+      <div class="footer">
+        <p class="muted">Read our <a href="./duokey-privacy.html?lang=en" data-local-page>Privacy Policy</a> and <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Terms of Use</a>.</p>
+      </div>
+    </article>
+  </main>
+  <script>
+    (() => {
+      const panels = document.querySelectorAll('[data-language]');
+      const buttons = document.querySelectorAll('[data-set-language]');
+      const requested = new URLSearchParams(window.location.search).get('lang');
+      const preferred = (navigator.language || 'zh').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+
+      function setLanguage(language, updateURL) {
+        const active = document.querySelector('[data-language="' + language + '"]');
+        panels.forEach(panel => { panel.hidden = panel !== active; });
+        buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.setLanguage === language)));
+        document.documentElement.lang = active.lang;
+        document.title = active.querySelector('h1').textContent + (language === 'en' ? ' — DuoKey' : ' — 双语输入法');
+        document.querySelector('meta[name="description"]').content = active.dataset.description;
+        document.querySelectorAll('[data-local-page]').forEach(link => {
+          const url = new URL(link.href);
+          url.searchParams.set('lang', language);
+          link.href = url.href;
+        });
+        if (updateURL) {
+          const url = new URL(window.location.href);
+          url.searchParams.set('lang', language);
+          try { window.history.replaceState(null, '', url); } catch { /* Local file previews may restrict URL changes. */ }
+        }
+      }
+
+      buttons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.setLanguage, true)));
+      setLanguage(requested === 'zh' || requested === 'en' ? requested : preferred, false);
+      document.querySelector('.language-switch').hidden = false;
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="双语输入法隐私政策：本机输入处理、离线翻译、本地学习、诊断与 App Store 购买的数据说明。" />
+  <title>隐私政策 — 双语输入法</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #eae6df;
+      --card: #fcfbf8;
+      --text: #1c1917;
+      --muted: #70685e;
+      --line: #ddd6cb;
+      --accent: #a63f16;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171614;
+        --card: #24211d;
+        --text: #faf8f5;
+        --muted: #b9b1a6;
+        --line: #484138;
+        --accent: #f7a47c;
+      }
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-wrap: anywhere;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    .language-switch { display: flex; justify-content: flex-end; gap: 8px; margin-bottom: 16px; }
+    .language-switch button {
+      min-height: 44px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 10px;
+      background: var(--card); color: var(--text); font: inherit; cursor: pointer;
+    }
+    .language-switch button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+    .language-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .card:not([hidden]) + .card { margin-top: 24px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 28px 24px; }
+    h1 { font-size: 1.75rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.2rem; margin: 28px 0 10px; }
+    h3 { font-size: 1.05rem; margin: 20px 0 8px; }
+    p { margin: 0 0 14px; }
+    .meta { color: var(--muted); margin: 0 0 24px; font-size: 0.95rem; }
+    ul { padding-left: 1.3rem; margin: 0 0 14px; }
+    li + li { margin-top: 8px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+    @media (max-width: 480px) {
+      main { padding: 20px 12px 40px; }
+      .card { padding: 24px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="language-switch" aria-label="语言 / Language" hidden>
+      <button type="button" lang="zh-Hans" data-set-language="zh" aria-pressed="false">中文</button>
+      <button type="button" lang="en" data-set-language="en" aria-pressed="false">English</button>
+    </nav>
+    <article class="card" lang="zh-Hans" data-language="zh" data-description="双语输入法隐私政策：本机输入处理、离线翻译、本地学习、诊断与 App Store 购买的数据说明。">
+      <h1>隐私政策</h1>
+      <p class="meta">双语输入法 · 最近更新：2026 年 12 月 7 日</p>
+
+      <p>本隐私政策说明你使用「双语输入法」（英文名 DuoKey，以下简称「本 App」或「我们」）的 iPhone、iPad 应用及键盘扩展时，相关信息如何被处理。</p>
+      <p>本 App 提供中英文输入、本地输入建议和离线翻译，无需注册 App 账户。我们不运营接收键盘输入正文或译文的服务器，App 不包含广告或第三方跟踪分析组件。</p>
+
+      <h2>1. 在设备上处理的信息</h2>
+      <h3>输入与翻译</h3>
+      <p>键盘会处理你输入的文字，以及 iOS 提供的有限上下文，用于组词、候选建议、标点匹配和译文插入。中文词库与输入建议在本机运行，英文单词补全使用设备上的系统词典。</p>
+      <p>翻译使用 Apple Translation 和已安装的语言包。开启即时翻译后，键盘会处理当前输入并显示译文预览，你可以在键盘或 App 配置中关闭该功能。简繁字形转换也在设备上完成。</p>
+
+      <h3>偏好设置与本地学习</h3>
+      <p>App 在本机保存键盘布局、所选语言、主题及输入辅助等设置。本地智能联想默认开启，可能保存选中的词汇及其拼音、选词频次、用于联想的短文本上下文，以及常用邮箱域名的选择偏好，用于改善本机输入建议。</p>
+      <p>你可以在「配置」中关闭「本地智能联想」。如需删除学习数据，可进入「配置 → 离线语言包与词库 → 清除 Rime 学习数据」。键盘会在下次使用时重置学习词库。关闭学习与删除学习数据是两个独立操作。</p>
+
+      <h3>技术诊断</h3>
+      <p>键盘会保留有限的本地诊断记录，帮助排查稳定性问题。内容可能包括时间戳、App 与操作系统版本、临时会话标识、进程标识、键盘生命周期事件、翻译状态，以及内存占用等数字信息。诊断记录不包含输入正文或译文。</p>
+      <p>App 保留当前诊断文件和前一份文件，达到大小限制时轮换。技术事件也会写入由操作系统管理的系统日志。App 不会自动上传这些记录。你可以通过「配置 → 键盘诊断」查看和导出报告。</p>
+
+      <h2>2. 键盘完全访问权限</h2>
+      <p>键盘请求「允许完全访问」，以通过设备上的共享容器与主 App 共享设置、本地学习数据、诊断文件和已验证的 Pro 状态，并从键盘使用系统翻译服务。</p>
+      <p>iOS 会提示完全访问可能允许键盘进行网络通信。授予该权限不会让本 App 将你的输入上传给我们。你可以随时在系统「设置 → 通用 → 键盘 → 键盘 → 双语输入法」中关闭该权限；关闭后，共享功能和键盘翻译可能无法使用。</p>
+
+      <h2>3. Apple 服务与购买</h2>
+      <p>下载语言包、加载 App Store 商品信息、购买和恢复购买时，会与 Apple 服务通信。Apple 根据其政策管理语言包下载与更新、Apple 账户、付款处理和购买记录。</p>
+      <p>App 使用 Apple StoreKit 验证购买，并判断 Pro 或可选支持徽章的可用状态。本地 Pro 状态会共享给键盘以解锁相应功能。我们不会收到你的银行卡信息。Pro 与支持徽章均为一次性购买项目。</p>
+      <p>有关 Apple 的数据处理方式，请查看 <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple 隐私政策</a>。你开启的设备备份或系统诊断共享由 Apple 相关设置控制。本 App 不提供自建云同步服务。</p>
+
+      <h2>4. 你主动发送给支持团队的信息</h2>
+      <p>当你向 <a href="mailto:lucky202408@gmail.com?subject=DuoKey%20Privacy">lucky202408@gmail.com</a> 发送邮件时，我们会收到你的邮箱地址、邮件内容，以及你主动附上的截图、诊断报告等附件。这些信息用于回复请求、排查问题并与你跟进沟通。</p>
+      <p>邮件由参与传送和存储的邮件服务处理。如果你通过系统分享面板导出诊断报告，所选接收方或服务将按其自身政策处理副本。发送前请检查附件并去除私人内容。</p>
+
+      <h2>5. 信息使用与共享</h2>
+      <p>我们不会出售你的个人信息，也不会将键盘输入用于广告。本地输入数据不会发送到开发者运营的分析或翻译服务。</p>
+      <p>你提供给支持团队的信息，可能由接收和回复请求所需的服务处理，或在适用法律及有效法律要求下披露。当你将文字插入其他 App 或分享报告时，后续处理由相应 App 或接收方负责。</p>
+
+      <h2>6. 保存、删除与你的选择</h2>
+      <ul>
+        <li><strong>偏好设置：</strong>保存在设备上，直到你修改设置或相关 App 数据被移除。</li>
+        <li><strong>本地学习：</strong>保留至你主动清除或相关 App 数据被移除。关闭学习会停止使用学习数据和继续学习，但不会自动删除已有学习数据。</li>
+        <li><strong>诊断信息：</strong>App 的本地文件按前述规则轮换，系统日志遵循操作系统的保留规则。你导出的副本由所选接收方保留。</li>
+        <li><strong>支持邮件：</strong>在处理请求及履行相关法律义务所需的期限内保存。你可以联系我们申请删除。</li>
+      </ul>
+      <p>删除 App 可能移除其本地数据；使用系统「卸载 App」功能可能保留数据，设备备份或导出的副本也可能继续由你控制。移除 App 不会删除 Apple 的购买记录。</p>
+      <p>根据所在地区的适用法律，你可能有权访问、更正、删除或限制使用已提供给我们的个人信息。请通过下方邮箱提出请求。我们无法访问或远程删除仅存储在你设备上的数据。</p>
+
+      <h2>7. 信息安全</h2>
+      <p>App 使用操作系统提供的应用存储和共享容器保护机制，限制诊断内容，并按前述方式在本机处理输入和翻译。任何存储或通信方式都无法保证绝对安全。</p>
+
+      <h2>8. 儿童隐私</h2>
+      <p>使用键盘无需提供姓名、年龄或联系方式。如果你是家长或监护人，并认为儿童通过支持渠道向我们提供了个人信息，请联系我们，以便核实并视情况删除相关信息。</p>
+
+      <h2>9. 政策更新</h2>
+      <p>我们可能随 App 的变化更新本政策。更新内容会发布在本页，并修改「最近更新」日期。对于重大变更，我们会在法律要求的情况下另行通知或征得同意。</p>
+
+      <h2>10. 联系我们</h2>
+      <p>如有隐私问题或相关请求，请发送邮件至 <a href="mailto:lucky202408@gmail.com?subject=DuoKey%20Privacy">lucky202408@gmail.com</a>。</p>
+
+      <div class="footer">
+        使用 App 时需要帮助？请查看<a href="./duokey-support.html?lang=zh" data-local-page>技术支持</a>。
+      </div>
+    </article>
+    <article class="card" lang="en" data-language="en" data-description="Privacy Policy for DuoKey, covering on-device typing, offline translation, local learning, diagnostics, and App Store purchases.">
+      <h1>Privacy Policy</h1>
+      <p class="meta">DuoKey · Last updated: December 7, 2026</p>
+
+      <p>This Privacy Policy explains how DuoKey (Chinese name: <span lang="zh-Hans">双语输入法</span>; “the app,” “we,” “us,” or “our”) handles information when you use its iPhone and iPad app and keyboard extension.</p>
+      <p>The app provides Chinese and English input, local input suggestions, and offline translation. No app account is required. We do not operate a server that receives your keyboard input or translations, and the app does not include advertising or third-party tracking analytics.</p>
+
+      <h2>1. Information Processed on Your Device</h2>
+      <h3>Typing and translation</h3>
+      <p>The keyboard processes the text you type and limited surrounding text made available by iOS to compose words, suggest candidates, match punctuation, and insert translations. Chinese dictionaries and input suggestions run locally. English word completion uses the system dictionary on your device.</p>
+      <p>Translation uses Apple Translation with installed language packs. When instant translation is enabled, the keyboard processes the current input to show a translation preview. You can turn this feature off in the keyboard or app settings. Simplified–Traditional Chinese character conversion also runs on your device.</p>
+
+      <h3>Preferences and local learning</h3>
+      <p>The app stores preferences such as keyboard layout, selected languages, theme, and input assistance settings locally. Local learning is enabled by default and may store selected words and their Pinyin readings, selection frequencies, short text context used for word suggestions, and preferred email domain suggestions. This information helps personalize input on your device.</p>
+      <p>You can disable <span lang="zh-Hans">本地智能联想</span> (Local Learning) in <span lang="zh-Hans">配置</span> (Settings). To delete learned data, open <span lang="zh-Hans">配置 → 离线语言包与词库 → 清除 Rime 学习数据</span> (Settings → Offline Language Packs &amp; Dictionaries → Clear Rime Learning Data). The keyboard resets its learned dictionary on its next use. Disabling learning and deleting learned data are separate actions.</p>
+
+      <h3>Technical diagnostics</h3>
+      <p>The keyboard keeps limited local diagnostic records to help investigate reliability issues. These can include timestamps, app and operating system versions, a temporary session identifier, process identifiers, keyboard lifecycle events, translation status, and numeric information such as memory usage. Diagnostic records do not contain input text or translations.</p>
+      <p>The app keeps a current diagnostic file and one previous file, rotating them as the size limit is reached. Technical events are also written to system logs managed by the operating system. The app does not automatically upload these records. You can review and export a report through <span lang="zh-Hans">配置 → 键盘诊断</span> (Settings → Keyboard Diagnostics).</p>
+
+      <h2>2. Keyboard Full Access</h2>
+      <p>The keyboard requests Allow Full Access so it can share settings, local learning data, diagnostic files, and verified Pro status with the main app through a shared container on your device, and use the system translation service from the keyboard.</p>
+      <p>iOS warns that Full Access can allow a keyboard to communicate over a network. Granting this permission does not cause this app to upload your input to us. You can revoke it at any time in Settings → General → Keyboard → Keyboards → <span lang="zh-Hans">双语输入法</span>; shared features and keyboard translation may then be unavailable.</p>
+
+      <h2>3. Apple Services and Purchases</h2>
+      <p>Downloading language packs, loading App Store product information, purchasing, and restoring purchases communicate with Apple services. Apple manages language pack delivery and updates, your Apple Account, payment processing, and purchase records under its own policies.</p>
+      <p>The app uses Apple StoreKit to verify purchases and determine whether Pro or the optional support badge is available. A local Pro status is shared with the keyboard to unlock eligible features. We do not receive your payment card details. Pro and the support badge are one-time purchases.</p>
+      <p>For information about Apple’s handling of data, see <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple’s Privacy Policy</a>. Any device backup or system diagnostic sharing you enable is controlled by your Apple settings. The app does not provide its own cloud synchronization service.</p>
+
+      <h2>4. Information You Send to Support</h2>
+      <p>If you email <a href="mailto:lucky202408@gmail.com?subject=DuoKey%20Privacy">lucky202408@gmail.com</a>, we receive your email address, message, and any attachments you choose to include, such as screenshots or diagnostic reports. We use this information to answer your request, investigate problems, and follow up with you.</p>
+      <p>Email is processed by the email services involved in delivering and storing the correspondence. If you export diagnostics through the system share sheet, the recipient or service you choose handles the exported copy under its own policies. Please review attachments and remove private content before sending them.</p>
+
+      <h2>5. Sharing and Use of Information</h2>
+      <p>We do not sell your personal information or use keyboard input for advertising. Local input data is not sent to a developer-operated analytics or translation service.</p>
+      <p>Information you provide to support may be handled by the services needed to receive and respond to your request, or disclosed when required by applicable law or a valid legal request. When you insert text into another app or share a report, that app or recipient controls its subsequent handling.</p>
+
+      <h2>6. Retention, Deletion, and Your Choices</h2>
+      <ul>
+        <li><strong>Preferences:</strong> remain on your device until changed or the associated app data is removed.</li>
+        <li><strong>Local learning:</strong> remains until cleared or the associated app data is removed. Turning learning off stops its use and further learning; it does not by itself erase existing learned data.</li>
+        <li><strong>Diagnostics:</strong> local app files are rotated as described above. System logs follow operating system retention rules. Copies you export remain with the destination you select.</li>
+        <li><strong>Support correspondence:</strong> is kept for as long as needed to address your request and any related legal obligations. You can contact us to request deletion.</li>
+      </ul>
+      <p>Deleting the app may remove its local data. Offloading an app can retain its data, and device backups or exported copies may remain under your control. Removing the app does not erase Apple’s purchase records.</p>
+      <p>Depending on your location, you may have rights to access, correct, delete, or restrict the use of personal information you have provided to us. Contact us using the email below to make a request. We cannot access or remotely erase data stored only on your device.</p>
+
+      <h2>7. Security</h2>
+      <p>The app uses the operating system’s app storage and shared-container protections. We limit diagnostic content and process typing and translation locally as described above. No method of storage or communication can be guaranteed completely secure.</p>
+
+      <h2>8. Children’s Privacy</h2>
+      <p>The app does not require users to provide a name, age, or contact details to use the keyboard. If you are a parent or guardian and believe a child has sent personal information to us through support, contact us so we can review and delete that information as appropriate.</p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this policy as the app changes. Updates will be posted on this page with a revised “Last updated” date. Where required, we will provide additional notice or obtain consent for material changes.</p>
+
+      <h2>10. Contact Us</h2>
+      <p>For privacy questions or requests, email <a href="mailto:lucky202408@gmail.com?subject=DuoKey%20Privacy">lucky202408@gmail.com</a>.</p>
+
+      <div class="footer">
+        Need help using the app? Visit <a href="./duokey-support.html?lang=en" data-local-page>Technical Support</a>.
+      </div>
+    </article>
+  </main>
+  <script>
+    (() => {
+      const panels = document.querySelectorAll('[data-language]');
+      const buttons = document.querySelectorAll('[data-set-language]');
+      const requested = new URLSearchParams(window.location.search).get('lang');
+      const preferred = (navigator.language || 'zh').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+
+      function setLanguage(language, updateURL) {
+        const active = document.querySelector('[data-language="' + language + '"]');
+        panels.forEach(panel => { panel.hidden = panel !== active; });
+        buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.setLanguage === language)));
+        document.documentElement.lang = active.lang;
+        document.title = active.querySelector('h1').textContent + (language === 'en' ? ' — DuoKey' : ' — 双语输入法');
+        document.querySelector('meta[name="description"]').content = active.dataset.description;
+        document.querySelectorAll('[data-local-page]').forEach(link => {
+          const url = new URL(link.href);
+          url.searchParams.set('lang', language);
+          link.href = url.href;
+        });
+        if (updateURL) {
+          const url = new URL(window.location.href);
+          url.searchParams.set('lang', language);
+          try { window.history.replaceState(null, '', url); } catch { /* Local file previews may restrict URL changes. */ }
+        }
+      }
+
+      buttons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.setLanguage, true)));
+      setLanguage(requested === 'zh' || requested === 'en' ? requested : preferred, false);
+      document.querySelector('.language-switch').hidden = false;
+    })();
+  </script>
+</body>
+</html>
