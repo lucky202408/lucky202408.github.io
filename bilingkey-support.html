@@ -86,13 +86,13 @@
     </nav>
     <article class="card" lang="zh-Hans" data-language="zh" data-description="双语输入法技术支持：键盘启用、离线翻译、本地智能联想、主题与购买问题。">
       <h1>技术支持</h1>
-      <p class="meta">双语输入法（DuoKey）— 支持离线翻译的中英双语键盘</p>
+      <p class="meta">双语输入法（BilingKey）— 支持离线翻译的中英双语键盘</p>
 
       <p>如果你在键盘启用、拼音或九宫格输入、翻译、主题或购买方面遇到问题，可以通过以下方式联系我们。</p>
 
       <h2>联系我们</h2>
-      <p>邮箱：<a href="mailto:lucky202408@gmail.com?subject=DuoKey%20Support">lucky202408@gmail.com</a></p>
-      <a class="cta" href="mailto:lucky202408@gmail.com?subject=DuoKey%20Support">发送支持邮件</a>
+      <p>邮箱：<a href="mailto:lucky202408@gmail.com?subject=BilingKey%20Support">lucky202408@gmail.com</a></p>
+      <a class="cta" href="mailto:lucky202408@gmail.com?subject=BilingKey%20Support">发送支持邮件</a>
 
       <div class="box">
         <p class="muted">为便于排查，请尽量提供：</p>
@@ -135,18 +135,18 @@
       <p>打开「配置 → 键盘诊断」，点击「刷新」后选择「导出」。报告包含技术事件、App 与系统版本，以及数字形式的诊断信息，不含输入正文或译文。只有在系统分享面板中选择接收方后，报告才会发送。</p>
 
       <div class="footer">
-        <p class="muted">查看<a href="./duokey-privacy.html?lang=zh" data-local-page>隐私政策</a>与 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">使用条款</a>。</p>
+        <p class="muted">查看<a href="./bilingkey-privacy.html?lang=zh" data-local-page>隐私政策</a>与 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">使用条款</a>。</p>
       </div>
     </article>
-    <article class="card" lang="en" data-language="en" data-description="Get help with DuoKey: keyboard setup, offline translation, local learning, themes, and purchases.">
+    <article class="card" lang="en" data-language="en" data-description="Get help with BilingKey: keyboard setup, offline translation, local learning, themes, and purchases.">
       <h1>Technical Support</h1>
-      <p class="meta">DuoKey — Chinese &amp; English keyboard with offline translation</p>
+      <p class="meta">BilingKey — Chinese &amp; English keyboard with offline translation</p>
 
-      <p>Need help with DuoKey’s keyboard setup, Pinyin or T9 input, translation, themes, or purchases? Contact us with the details below. DuoKey is listed as <span lang="zh-Hans">双语输入法</span> on your device.</p>
+      <p>Need help with BilingKey’s keyboard setup, Pinyin or T9 input, translation, themes, or purchases? Contact us with the details below. BilingKey is listed as <span lang="zh-Hans">双语输入法</span> on your device.</p>
 
       <h2>Contact</h2>
-      <p>Email: <a href="mailto:lucky202408@gmail.com?subject=DuoKey%20Support">lucky202408@gmail.com</a></p>
-      <a class="cta" href="mailto:lucky202408@gmail.com?subject=DuoKey%20Support">Email Support</a>
+      <p>Email: <a href="mailto:lucky202408@gmail.com?subject=BilingKey%20Support">lucky202408@gmail.com</a></p>
+      <a class="cta" href="mailto:lucky202408@gmail.com?subject=BilingKey%20Support">Email Support</a>
 
       <div class="box">
         <p class="muted">To help us investigate, please include:</p>
@@ -189,7 +189,7 @@
       <p>Open <span lang="zh-Hans">配置 → 键盘诊断</span> (Settings → Keyboard Diagnostics), tap Refresh, then Export. The report contains technical events, app and system versions, and numeric diagnostic information; it excludes input text and translations. Reports are sent only when you choose a destination in the system share sheet.</p>
 
       <div class="footer">
-        <p class="muted">Read our <a href="./duokey-privacy.html?lang=en" data-local-page>Privacy Policy</a> and <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Terms of Use</a>.</p>
+        <p class="muted">Read our <a href="./bilingkey-privacy.html?lang=en" data-local-page>Privacy Policy</a> and <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Terms of Use</a>.</p>
       </div>
     </article>
   </main>
@@ -205,7 +205,7 @@
         panels.forEach(panel => { panel.hidden = panel !== active; });
         buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.setLanguage === language)));
         document.documentElement.lang = active.lang;
-        document.title = active.querySelector('h1').textContent + (language === 'en' ? ' — DuoKey' : ' — 双语输入法');
+        document.title = active.querySelector('h1').textContent + (language === 'en' ? ' — BilingKey' : ' — 双语输入法');
         document.querySelector('meta[name="description"]').content = active.dataset.description;
         document.querySelectorAll('[data-local-page]').forEach(link => {
           const url = new URL(link.href);
