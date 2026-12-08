@@ -1,0 +1,77 @@
+{
+  "rebuilt_from_source": true,
+  "build_log": "/tmp/lukey-source-rebuild-data-clean-retry.log",
+  "files": {
+    "bilingual.gram": {
+      "same_bytes": true,
+      "supplied_sha256": "b9e96d35db98ab5b18a0c663134cb8b876f1e677363b632d29f6a71fb1e514a6",
+      "rebuilt_sha256": "b9e96d35db98ab5b18a0c663134cb8b876f1e677363b632d29f6a71fb1e514a6",
+      "supplied_bytes": 4932652,
+      "rebuilt_bytes": 4932652
+    },
+    "predictions.tsv": {
+      "same_bytes": true,
+      "supplied_sha256": "d6706f0b93a7246de5c841be2eacc061cabe65c113f8baf415c64e2a85bde885",
+      "rebuilt_sha256": "d6706f0b93a7246de5c841be2eacc061cabe65c113f8baf415c64e2a85bde885",
+      "supplied_bytes": 2145944,
+      "rebuilt_bytes": 2145944
+    },
+    "bilingual_essay.dict.yaml": {
+      "same_bytes": true,
+      "supplied_sha256": "35bd588f6d565a1fc298409f34c30c0bcca1f291666e8a4013c21f84c4c6ec88",
+      "rebuilt_sha256": "35bd588f6d565a1fc298409f34c30c0bcca1f291666e8a4013c21f84c4c6ec88",
+      "supplied_bytes": 8083248,
+      "rebuilt_bytes": 8083248,
+      "same_except_build_timestamps": true
+    },
+    "build/bilingual.table.bin": {
+      "same_bytes": true,
+      "supplied_sha256": "ca66b7a018daddb8766d32f7fcd26bf6c976fc3b6775850cdd850381af157da0",
+      "rebuilt_sha256": "ca66b7a018daddb8766d32f7fcd26bf6c976fc3b6775850cdd850381af157da0",
+      "supplied_bytes": 10141288,
+      "rebuilt_bytes": 10141288
+    },
+    "build/bilingual.prism.bin": {
+      "same_bytes": false,
+      "supplied_sha256": "1c9d07c0f917574cf39940e8df9c6e890a037124ce9bd9c64e00d3c5bb26e714",
+      "rebuilt_sha256": "7f1ab840fba68953fa7e6b83f6acf1ec596e8a815ba93426bc696a9663a029d4",
+      "supplied_bytes": 30124,
+      "rebuilt_bytes": 30124,
+      "differing_byte_offsets": [
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "build/bilingual_t9.prism.bin": {
+      "same_bytes": false,
+      "supplied_sha256": "241a568e9616e9ddaffcad1de47c09a49fbbea00dc118f7ae651e8109cb4aba6",
+      "rebuilt_sha256": "687d62292d37a07eed4457806bea6e5f2a8a4782e4094b3685c61ffdf4915b44",
+      "supplied_bytes": 24108,
+      "rebuilt_bytes": 24108,
+      "differing_byte_offsets": [
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "build/bilingual_pinyin.schema.yaml": {
+      "same_bytes": false,
+      "supplied_sha256": "173bba15935663aa1c416d59cf4a5a6684e571a6f34ca01e6a320a116752697e",
+      "rebuilt_sha256": "75f03289c82fee7d116bdc8cbaee946313ba930b3526c3642ac2f36c4b2c921c",
+      "supplied_bytes": 35321,
+      "rebuilt_bytes": 35321,
+      "same_except_build_timestamps": true
+    },
+    "build/bilingual_t9.schema.yaml": {
+      "same_bytes": false,
+      "supplied_sha256": "74df80300531b273c7c00a4af8ba4a6e38cf4e1dc922f1b10d1a594e1fcaa1fa",
+      "rebuilt_sha256": "035524de0813e624ea6d6aed851aa0e3ee56bead8cdf3f4e1c03351243c3bd3b",
+      "supplied_bytes": 35388,
+      "rebuilt_bytes": 35388,
+      "same_except_build_timestamps": true
+    }
+  }
+}
